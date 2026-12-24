@@ -52,7 +52,7 @@
 | Socialstyrelsen | [الترخيص لشهادات من خارج EU/EES](https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/201780-om-legitimation-och-annat-behorighetsbevis-vid-utbildning-fran-tredjeland/) | قُرئ المحتوى | 2026-12-24 |
 | Socialstyrelsen | [طريق ترخيص الممرضين (PDF)](https://www.socialstyrelsen.se/globalassets/sharepoint-dokument/dokument-webb/blankett/praktisk-tjanstgoring--sjukskoterska.pdf) | قُرئ المحتوى | 2026-12-24 |
 | Socialstyrelsen | [اللقب المحمي undersköterska](https://legitimation.socialstyrelsen.se/skyddad-yrkestitel-for-underskoterska/information-om-skyddad-yrkestitel/) | قُرئ المحتوى | 2026-12-24 |
-| Elsäkerhetsverket | [ترخيص elinstallatör](https://www.elsakerhetsverket.se/yrkespersoner/ansok-om-auktorisation/vad-ar-auktorisation/) | قُرئ المحتوى | 2026-12-24 |
+| Elsäkerhetsverket | [ترخيص elinstallatör](https://www.elsakerhetsverket.se/yrkespersoner/auktorisation/vad-ar-auktorisation) | قُرئ المحتوى | 2026-12-24 |
 | Elsäkerhetsverket | [من يحق له العمل الكهربائي](https://elsakerhetsverket.se/yrkespersoner/arbeta-med-elinstallationer/vem-far-utfora-elinstallationsarbete) | قُرئ المحتوى | 2026-12-24 |
 | Transportstyrelsen | [رخص النقل والقيادة المهنية](https://www.transportstyrelsen.se/) | **رابط لم يُقرأ محتواه** | 2026-12-24 |
 | Svenska institutet | [SI Scholarship for Global Professionals](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) | قُرئ المحتوى | 2026-12-24 |
