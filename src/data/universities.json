@@ -1,0 +1,646 @@
+[
+ {
+  "name": "Uppsala universitet",
+  "city": [
+   "Uppsala",
+   "Visby"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Lunds universitet",
+  "city": [
+   "Lund",
+   "Malmö",
+   "Helsingborg"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "مجتمع وإنسانيات",
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Göteborgs universitet",
+  "city": [
+   "Göteborg"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات",
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Stockholms universitet",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Umeå universitet",
+  "city": [
+   "Umeå"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات",
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Linköpings universitet",
+  "city": [
+   "Linköping",
+   "Norrköping"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Karolinska institutet",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "صحة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "KTH",
+  "city": [
+   "Stockholm",
+   "Södertälje"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "تقنية وهندسة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Chalmers tekniska högskola",
+  "city": [
+   "Göteborg"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "تقنية وهندسة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Luleå tekniska universitet",
+  "city": [
+   "Luleå",
+   "Skellefteå"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Handelshögskolan i Stockholm",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "اقتصاد وإدارة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Sveriges lantbruksuniversitet (SLU)",
+  "city": [
+   "Uppsala",
+   "Alnarp",
+   "Umeå"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "زراعة وبيئة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Karlstads universitet",
+  "city": [
+   "Karlstad"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Linnéuniversitetet",
+  "city": [
+   "Växjö",
+   "Kalmar"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Örebro universitet",
+  "city": [
+   "Örebro"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Mittuniversitetet",
+  "city": [
+   "Sundsvall",
+   "Östersund"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Malmö universitet",
+  "city": [
+   "Malmö"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "شامل",
+   "تقنية وهندسة",
+   "صحة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Mälardalens universitet",
+  "city": [
+   "Västerås",
+   "Eskilstuna"
+  ],
+  "kind": "جامعة",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Blekinge tekniska högskola",
+  "city": [
+   "Karlskrona",
+   "Karlshamn"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan Dalarna",
+  "city": [
+   "Falun",
+   "Borlänge"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan i Borås",
+  "city": [
+   "Borås"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan i Gävle",
+  "city": [
+   "Gävle"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan i Halmstad",
+  "city": [
+   "Halmstad"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan i Skövde",
+  "city": [
+   "Skövde"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan Kristianstad",
+  "city": [
+   "Kristianstad"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Högskolan Väst",
+  "city": [
+   "Trollhättan"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Jönköping University",
+  "city": [
+   "Jönköping"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "تقنية وهندسة",
+   "صحة",
+   "اقتصاد وإدارة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Södertörns högskola",
+  "city": [
+   "Huddinge"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "اقتصاد وإدارة",
+   "تعليم",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Försvarshögskolan",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Gymnastik- och idrottshögskolan (GIH)",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "صحة",
+   "تعليم"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Marie Cederschiöld högskola",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "صحة",
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Röda Korsets Högskola",
+  "city": [
+   "Huddinge"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "صحة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Sophiahemmet högskola",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "صحة"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Enskilda högskolan Stockholm",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "مجتمع وإنسانيات"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Stockholms konstnärliga högskola",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "name": "Beckmans designhögskola",
+  "city": [
+   "Stockholm"
+  ],
+  "kind": "كلية جامعية",
+  "fields": [
+   "فنون"
+  ],
+  "sources": [
+   "st_list",
+   "uka_list"
+  ],
+  "verified": "2026-12-24"
+ }
+]

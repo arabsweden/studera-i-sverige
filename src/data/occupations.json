@@ -1,0 +1,220 @@
+[
+ {
+  "id": "nurse",
+  "title": "ممرض/ممرضة",
+  "sv": "Sjuksköterska",
+  "area": "الرعاية",
+  "paths": [
+   "university"
+  ],
+  "licence": "تحتاج إلى legitimation من Socialstyrelsen. لشهادة من خارج EU/EES: فحص الشهادة، اختبار معرفة بالسويدية، تدريب عملي، دورة في التشريعات، وإثبات اللغة.",
+  "regulated": "yes",
+  "sources": [
+   "soc_nurse",
+   "soc_third"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "doctor",
+  "title": "طبيب/طبيبة",
+  "sv": "Läkare",
+  "area": "الرعاية",
+  "paths": [
+   "university"
+  ],
+  "licence": "مهنة تحتاج إلى legitimation من Socialstyrelsen، ولها مسار خاص لشهادات خارج EU/EES.",
+  "regulated": "yes",
+  "sources": [
+   "soc_third",
+   "uhr_apply"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "usk",
+  "title": "مساعد تمريض",
+  "sv": "Undersköterska",
+  "area": "الرعاية",
+  "paths": [
+   "yrkesvux",
+   "komvux"
+  ],
+  "licence": "لقب محمي منذ 1 يوليو 2023: تحتاج إلى إثبات من Socialstyrelsen لاستخدامه. من درس خارج EU/EES وسويسرا يحتاج أيضًا إلى تدريب عملي.",
+  "regulated": "yes",
+  "sources": [
+   "soc_usk"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "teacher",
+  "title": "معلّم/معلّمة",
+  "sv": "Lärare",
+  "area": "التعليم",
+  "paths": [
+   "university"
+  ],
+  "licence": "الترخيص وأهلية تدريس المواد لدى Skolverket، وتقييم شهادة التعليم الأجنبية عندها أيضًا.",
+  "regulated": "yes",
+  "sources": [
+   "sk_leg",
+   "uhr_service"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "electrician",
+  "title": "كهربائي",
+  "sv": "Elektriker / elinstallatör",
+  "area": "الكهرباء",
+  "paths": [
+   "yrkesvux",
+   "amu",
+   "yh"
+  ],
+  "licence": "لقب elinstallatör يحتاج إلى auktorisation من Elsäkerhetsverket بتعليم وخبرة. يمكن العمل دونها ضمن برنامج الرقابة الذاتية لشركة تركيبات؛ والعمل خارج هاتين الحالتين ممنوع.",
+  "regulated": "yes",
+  "sources": [
+   "els",
+   "els_who"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "carpenter",
+  "title": "نجار بناء",
+  "sv": "Snickare / träarbetare",
+  "area": "البناء",
+  "paths": [
+   "yrkesvux",
+   "ny",
+   "amu"
+  ],
+  "licence": "راجع قائمة UHR للمهن المنظمة، واسأل المدرسة عن الشهادة المهنية التي يطلبها القطاع.",
+  "regulated": "check",
+  "sources": [
+   "uhr_reg",
+   "af_barometer"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "site",
+  "title": "مشرف موقع بناء",
+  "sv": "Arbetsledare bygg",
+  "area": "البناء",
+  "paths": [
+   "yh",
+   "university"
+  ],
+  "licence": "راجع قائمة UHR للمهن المنظمة. دور kontrollansvarig تحديدًا منظَّم لدى Boverket.",
+  "regulated": "check",
+  "sources": [
+   "uhr_reg",
+   "yh_search"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "truck",
+  "title": "سائق شاحنة أو حافلة",
+  "sv": "Lastbils- / bussförare",
+  "area": "النقل",
+  "paths": [
+   "yrkesvux",
+   "amu"
+  ],
+  "licence": "تحتاج إلى رخصة من الفئة المناسبة وتأهيل مهني للسائقين. راجع الشروط والعمر الحاليين لدى Transportstyrelsen؛ لم نقرأ صفحتها بعد.",
+  "regulated": "check",
+  "sources": [
+   "transport"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "taxi",
+  "title": "سائق تاكسي",
+  "sv": "Taxiförare",
+  "area": "النقل",
+  "paths": [
+   "amu"
+  ],
+  "licence": "مهنة منظمة، والجهة المختصة Transportstyrelsen.",
+  "regulated": "yes",
+  "sources": [
+   "uhr_reg",
+   "transport"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "dev",
+  "title": "مطوّر برمجيات",
+  "sv": "Systemutvecklare",
+  "area": "التقنية",
+  "paths": [
+   "yh",
+   "university"
+  ],
+  "licence": "راجع قائمة UHR للمهن المنظمة. أصحاب العمل يهتمون غالبًا بالخبرة ونماذج الأعمال.",
+  "regulated": "check",
+  "sources": [
+   "uhr_reg",
+   "yh_search",
+   "af_barometer"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "cook",
+  "title": "طبّاخ",
+  "sv": "Kock",
+  "area": "المطاعم",
+  "paths": [
+   "yrkesvux",
+   "ny",
+   "amu"
+  ],
+  "licence": "راجع قائمة UHR للمهن المنظمة، واسأل عن تدريب سلامة الغذاء لدى المدرسة أو صاحب العمل.",
+  "regulated": "check",
+  "sources": [
+   "uhr_reg",
+   "af_barometer"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "admin",
+  "title": "محاسبة وإدارة",
+  "sv": "Ekonomiassistent / redovisning",
+  "area": "الإدارة",
+  "paths": [
+   "yh",
+   "yrkesvux",
+   "university"
+  ],
+  "licence": "راجع قائمة UHR للمهن المنظمة، فبعض أدوار التدقيق المالي لها شروط خاصة.",
+  "regulated": "check",
+  "sources": [
+   "uhr_reg",
+   "yh_search"
+  ],
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "guard",
+  "title": "حارس أمن",
+  "sv": "Väktare",
+  "area": "الأمن",
+  "paths": [
+   "amu"
+  ],
+  "licence": "مهنة منظمة. تشير قائمة UHR إلى Länsstyrelsen i Stockholms län جهةً مختصة بالشهادات الأجنبية.",
+  "regulated": "yes",
+  "sources": [
+   "uhr_reg"
+  ],
+  "verified": "2026-12-24"
+ }
+]

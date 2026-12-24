@@ -1,0 +1,418 @@
+[
+ {
+  "id": "ua_dates",
+  "org": "University Admissions",
+  "title": "مواعيد فصل الخريف",
+  "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "ua_fee",
+  "org": "University Admissions",
+  "title": "رسم طلب التقديم",
+  "url": "https://www.universityadmissions.se/en/apply-to-masters/pay-your-application-fee-non-eueea-masters/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "ua_rounds",
+  "org": "University Admissions",
+  "title": "جولتا القبول",
+  "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/admission-rounds-and-spring-semester-availability/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "ua_search",
+  "org": "University Admissions",
+  "title": "البحث عن البرامج الدولية",
+  "url": "https://www.universityadmissions.se/intl/search",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "antagning",
+  "org": "Antagning.se",
+  "title": "التقديم الجامعي من داخل السويد",
+  "url": "https://www.antagning.se/",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_apply",
+  "org": "Studera.nu",
+  "title": "كيف تقدّم إلى الجامعة",
+  "url": "https://www.studera.nu/sa-kommer-du-in/anmalan-och-antagning/sa-anmaler-du-dig/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_basic",
+  "org": "Studera.nu",
+  "title": "الأهلية الأساسية للجامعة",
+  "url": "https://www.studera.nu/sa-kommer-du-in/behorig/grundlaggande-behorighet/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_phd",
+  "org": "Studera.nu",
+  "title": "القبول والأهلية للدكتوراه",
+  "url": "https://www.studera.nu/att-valja-utbildning/vagar/forskarstudier/antagning-behorighet/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_phd2",
+  "org": "Studera.nu",
+  "title": "دراسات الدكتوراه",
+  "url": "https://www.studera.nu/att-valja-utbildning/vagar/forskarstudier/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_compare",
+  "org": "Studera.nu",
+  "title": "ابحث وقارن بين البرامج",
+  "url": "https://www.studera.nu/att-valja-utbildning/smart-studieval/jamfor-utbildningar/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "st_list",
+  "org": "Studera.nu",
+  "title": "عناوين الجامعات والكليات",
+  "url": "https://www.studera.nu/att-valja-utbildning/adresser/uoh/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "uka_list",
+  "org": "UKÄ",
+  "title": "قائمة مؤسسات التعليم العالي",
+  "url": "https://www.uka.se/swedish-higher-education-authority/about-higher-education/universities-university-colleges-and-other-education-providers/higher-education-institutions",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "mig_study",
+  "org": "Migrationsverket",
+  "title": "إقامة الدراسة في التعليم العالي",
+  "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "mig_phd",
+  "org": "Migrationsverket",
+  "title": "إقامة دراسة الدكتوراه",
+  "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/doctoral-studies.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "mig_after",
+  "org": "Migrationsverket",
+  "title": "البحث عن عمل بعد التخرج",
+  "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "mig_news",
+  "org": "Migrationsverket",
+  "title": "قواعد إقامة الدراسة الجديدة 2026",
+  "url": "https://www.migrationsverket.se/nyheter/news-archive/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "csn_out",
+  "org": "CSN",
+  "title": "حق التمويل: مواطنو دول خارج EU/EES",
+  "url": "https://www.csn.se/bidrag-och-lan/for-din-situation/utlandsk-medborgare/ratt-till-svenskt-studiestod/sverige/utanfor-eu-ees-eller-schweiz.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "csn_eu",
+  "org": "CSN",
+  "title": "حق التمويل: مواطنو EU/EES وسويسرا",
+  "url": "https://www.csn.se/bidrag-och-lan/for-din-situation/utlandsk-medborgare/ratt-till-svenskt-studiestod/sverige/inom-eu-ees-eller-schweiz.html",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "csn_amount",
+  "org": "CSN",
+  "title": "مبالغ التمويل الدراسي 2027 (PDF)",
+  "url": "https://www.csn.se/download/18.49f1c72e1a0a461d0221148/1793954038889/2437B_belopp_2611.pdf",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "csn_apply",
+  "org": "CSN",
+  "title": "طلب التمويل الدراسي",
+  "url": "https://www.csn.se/bidrag-och-lan/studiemedel.html",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "uhr_service",
+  "org": "UHR",
+  "title": "ماذا تعادل شهادتك في السويد",
+  "url": "https://www.uhr.se/bedomning-av-utlandsk-utbildning/vad-utbildning-motsvarar/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "uhr_apply",
+  "org": "UHR",
+  "title": "طلب تقييم الشهادة",
+  "url": "https://www.uhr.se/bedomning-av-utlandsk-utbildning/ansoka-om-bedomning/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "uhr_who",
+  "org": "UHR",
+  "title": "من يحق له طلب التقييم",
+  "url": "https://www.uhr.se/bedomning-av-utlandsk-utbildning/for-dig-som-vagleder-andra/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "uhr_reg",
+  "org": "UHR",
+  "title": "المهن المنظمة والجهات المختصة",
+  "url": "https://uhr.se/bedomning-av-utlandsk-utbildning/information-innan-ansokan/Arbeta-i-Sverige/Reglerade-yrken",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "yh_en",
+  "org": "Yrkeshögskolan",
+  "title": "التعليم المهني العالي (بالإنجليزية)",
+  "url": "https://www.yrkeshogskolan.se/in-english",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "yh_search",
+  "org": "Yrkeshögskolan",
+  "title": "البحث عن برنامج",
+  "url": "https://www.yrkeshogskolan.se/hitta-utbildning/program",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "yh_fees",
+  "org": "Yrkeshögskolan",
+  "title": "التمويل والرسوم",
+  "url": "https://www.yrkeshogskolan.se/studiemedel-och-studieavgifter",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "yh_elig",
+  "org": "MYH",
+  "title": "خطوات فحص أهلية YH",
+  "url": "https://info.myh.se/fragor-och-svar/for-studerande/yrkeshogskolan",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "ny_info",
+  "org": "MYH",
+  "title": "Nationell yrkesutbildning",
+  "url": "https://www.myh.se/for-vagledare/nationell-yrkesutbildning",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "ny_rules",
+  "org": "MYH",
+  "title": "شروط القبول في NY",
+  "url": "https://minasidor.myh.se/hjalp-och-information/guider/pilotverksamhet-yrkesutbildning/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_sfi",
+  "org": "Skolverket",
+  "title": "الحق في SFI",
+  "url": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-till-sfi",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_komvux",
+  "org": "Skolverket",
+  "title": "الأهلية والقبول في Komvux الثانوي",
+  "url": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-behorighet-och-antagning-till-komvux-pa-gymnasial-niva",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_sva",
+  "org": "Skolverket",
+  "title": "السويدية لغةً ثانية",
+  "url": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/undervisning-i-svenska-som-andrasprak",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_kombi",
+  "org": "Skolverket",
+  "title": "المهنة مع اللغة في Komvux",
+  "url": "https://www.skolverket.se/styrning-och-ansvar/anordna-utbildning/nyanlandas-utbildning/mottagande-och-utbildning-i-komvux/organisera-och-genomfora-kombinationsutbildningar-inom-komvux",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_leg",
+  "org": "Skolverket",
+  "title": "شروط التدريس والترخيص",
+  "url": "https://www.skolverket.se/kompetensutveckling/legitimation/regler-och-krav-for-legitimation/krav-for-att-fa-behorighet-att-undervisa",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sk_guide",
+  "org": "Skolverket",
+  "title": "Utbildningsguiden دليل التعليم",
+  "url": "https://utbildningsguiden.skolverket.se/",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "fhs",
+  "org": "Folkhögskola.nu",
+  "title": "المسار العام Allmän kurs",
+  "url": "https://www.folkhogskola.nu/vad-ar-folkhogskola/kurser/allman-kurs/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "fhs_home",
+  "org": "Folkhögskola.nu",
+  "title": "البحث عن مدرسة أو دورة",
+  "url": "https://www.folkhogskola.nu/",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "af_amu",
+  "org": "Arbetsförmedlingen",
+  "title": "التدريب المهني لسوق العمل",
+  "url": "https://arbetsformedlingen.se/for-arbetssokande/vilket-yrke-passar-dig/valj-ratt-utbildning/arbetsmarknadsutbildning",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "af_guide",
+  "org": "Arbetsförmedlingen",
+  "title": "الإرشاد المهني",
+  "url": "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/support-a-z/career-guidance",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "af_barometer",
+  "org": "Arbetsförmedlingen",
+  "title": "مؤشر المهن Yrkesbarometern",
+  "url": "https://arbetsformedlingen.se/statistik/yrkes--och-kompetensanalyser",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "soc_third",
+  "org": "Socialstyrelsen",
+  "title": "الترخيص لشهادات من خارج EU/EES",
+  "url": "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/201780-om-legitimation-och-annat-behorighetsbevis-vid-utbildning-fran-tredjeland/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "soc_nurse",
+  "org": "Socialstyrelsen",
+  "title": "طريق ترخيص الممرضين (PDF)",
+  "url": "https://www.socialstyrelsen.se/globalassets/sharepoint-dokument/dokument-webb/blankett/praktisk-tjanstgoring--sjukskoterska.pdf",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "soc_usk",
+  "org": "Socialstyrelsen",
+  "title": "اللقب المحمي undersköterska",
+  "url": "https://legitimation.socialstyrelsen.se/skyddad-yrkestitel-for-underskoterska/information-om-skyddad-yrkestitel/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "els",
+  "org": "Elsäkerhetsverket",
+  "title": "ترخيص elinstallatör",
+  "url": "https://www.elsakerhetsverket.se/yrkespersoner/ansok-om-auktorisation/vad-ar-auktorisation/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "els_who",
+  "org": "Elsäkerhetsverket",
+  "title": "من يحق له العمل الكهربائي",
+  "url": "https://elsakerhetsverket.se/yrkespersoner/arbeta-med-elinstallationer/vem-far-utfora-elinstallationsarbete",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "transport",
+  "org": "Transportstyrelsen",
+  "title": "رخص النقل والقيادة المهنية",
+  "url": "https://www.transportstyrelsen.se/",
+  "status": "link",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "si",
+  "org": "Svenska institutet",
+  "title": "SI Scholarship for Global Professionals",
+  "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "si_stem",
+  "org": "Svenska institutet",
+  "title": "Pioneering Women in STEM",
+  "url": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "si_faq",
+  "org": "Svenska institutet",
+  "title": "أسئلة عن منح الماجستير",
+  "url": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sis",
+  "org": "Study in Sweden",
+  "title": "خطوات التقديم من الخارج",
+  "url": "https://studyinsweden.se/ready-to-apply-to-study-in-sweden/",
+  "status": "read",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "sis_home",
+  "org": "Study in Sweden",
+  "title": "السكن والتأمين والحياة الطلابية",
+  "url": "https://studyinsweden.se/",
+  "status": "link",
+  "verified": "2026-12-24"
+ }
+]
