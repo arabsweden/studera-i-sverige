@@ -21,23 +21,38 @@ jobs:
       - name: Extract project archive
         run: |
           if [ -f studera-i-sverige.zip ]; then
+            cp .github/workflows/pages.yml /tmp/pages.yml
             mkdir -p /tmp/site
             unzip -o studera-i-sverige.zip -d /tmp/site
             rm studera-i-sverige.zip
             if [ -d /tmp/site/studera-i-sverige ]; then SRC=/tmp/site/studera-i-sverige; else SRC=/tmp/site; fi
             cp -a "$SRC"/. .
-            rm -rf __MACOSX
+            rm -rf __MACOSX .github
+            mkdir -p .github/workflows
+            cp /tmp/pages.yml .github/workflows/pages.yml
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
             git commit -m "Extract studera-i-sverige project files" || true
             git push
           fi
+          cat vite.config.ts || cat vite.config.js || true
+          cat package.json || true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Build
+        run: |
+          if [ -f package.json ]; then
+            npm ci || npm install
+            npm run build
+          fi
       - uses: actions/configure-pages@v5
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
